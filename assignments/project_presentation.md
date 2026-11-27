@@ -14,7 +14,7 @@ The checklist below covers what to include in your presentation:
 2. [ ] Introduce yourselves!
 3. [ ] Explain what your research questions are. Include context to motivate why the viewer should care.
 4. [ ] Clearly explain the variables that you chose to analyze to answer your questions.
-5. [ ] Explain what answer was founds.
+5. [ ] Explain what answer was found.
 6. [ ] Present and explain your charts. (Take time to do this slowly and thoroughly!)
 7. [ ] Show how your charts supports your answer.
 8. [ ] Explain steps in your data processing method, from download to final results. Please don’t show code; instead, talk the viewer through what you did. A diagram such as a flow chart might be helpful here.
