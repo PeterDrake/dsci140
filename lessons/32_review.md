@@ -83,9 +83,6 @@
 * `.str` accessor to perform string operations
 * `Timestamp` and `Timedelta`
 * Visualization
-  * Matplotlib
-  * Pandas
-  * Seaborn
 * Performance hints
   * Omit needless computation (and data)
   * Avoid raw Python iteration
